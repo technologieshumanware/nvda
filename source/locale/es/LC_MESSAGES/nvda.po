@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-09 08:28+0000\n"
-"PO-Revision-Date: 2026-04-13 00:28\n"
+"POT-Creation-Date: 2026-11-09 11:14-0500\n"
+"PO-Revision-Date: 2026-11-23 08:09+0100\n"
 "Last-Translator: \n"
 "Language-Team: Spanish\n"
 "Language: es_ES\n"
@@ -17,6 +17,33 @@ msgstr ""
 "X-Crowdin-Language: es-ES\n"
 "X-Crowdin-Project: nvda\n"
 "X-Crowdin-Project-ID: 598017\n"
+"X-Generator: Poedit 3.10\n"
+
+#: appModules/powerpnt.py:2042
+#, fuzzy
+msgid "Find next / Read notes in presentation mode"
+msgstr "Ir a la siguiente diapositiva / Leer las notas en modo de presentación"
+
+#: gui/startupDialogs.py:179
+msgid "Launcher"
+msgstr "Lanzador"
+
+#. Translators: Input help message for Toggle Keyboard Layout command.
+#: humanwareCommands.py:580
+msgid "Toggle Keyboard Layout shortcut"
+msgstr "Atajo de teclado para «Cambiar la distribución de teclado»"
+
+#. Translators: Input help message for generate control + up arrow command.
+#: humanwareCommands.py:699
+#, fuzzy
+msgid "Generates control+up arrow"
+msgstr "Genera Control + flecha arriba"
+
+#. Translators: Input help message for generate control + down arrow command.
+#: humanwareCommands.py:707
+#, fuzzy
+msgid "Generates control+down arrow"
+msgstr "Genera Control + flecha abajo"
 
 #. Translators: shown when an addon API version string is unknown
 #. Translators: The word for an unknown control type.

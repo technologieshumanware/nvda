@@ -1125,6 +1125,10 @@ def main():
 
 	sessionTracking.initialize()
 
+	import windowsLanguageTracking
+
+	windowsLanguageTracking.initialize()
+
 	NVDAState._TrackNVDAInitialization.markInitializationComplete()
 
 	log.info("NVDA initialized")
@@ -1155,6 +1159,7 @@ def main():
 		# we should then stop the ongoing thread for the pipe server
 		nvdaPipeServer.shutdown()
 
+	_terminate(windowsLanguageTracking)
 	_terminate(gui)
 	config.saveOnExit()
 

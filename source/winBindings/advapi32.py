@@ -1,3 +1,6 @@
+# This file was modified for the BrailleNote evolve
+# Technologies Humanware 2026
+
 # A part of NonVisual Desktop Access (NVDA)
 # Copyright (C) 2025-2026 NV Access Limited
 # This file may be used under the terms of the GNU General Public License, version 2 or later, as modified by the NVDA license.
@@ -31,6 +34,7 @@ __all__ = (
 	"OpenProcessToken",
 	"RegCloseKey",
 	"RegDeleteTree",
+	"RegNotifyChangeKeyValue",
 	"RegOpenKeyEx",
 	"RegQueryValueEx",
 	"CreateProcessAsUser",
@@ -93,6 +97,36 @@ RegDeleteTree.argtypes = (
 	LPCWSTR,  # lpSubKey
 )
 RegDeleteTree.restype = LONG
+
+
+class RegNotifyFilter(IntEnum):
+	"""
+	The changes that should be reported by ``RegNotifyChangeKeyValue``.
+
+	.. seealso::
+		https://learn.microsoft.com/en-us/windows/win32/api/winreg/nf-winreg-regnotifychangekeyvalue
+	"""
+
+	NAME = 0x1
+	"""REG_NOTIFY_CHANGE_NAME: Notify the caller if a subkey is added or deleted."""
+	LAST_SET = 0x4
+	"""REG_NOTIFY_CHANGE_LAST_SET: Notify the caller of changes to a value of the key."""
+
+
+RegNotifyChangeKeyValue = WINFUNCTYPE(None)(("RegNotifyChangeKeyValue", dll))
+"""
+Notifies the caller about changes to the attributes or contents of a specified registry key.
+.. seealso::
+	https://learn.microsoft.com/en-us/windows/win32/api/winreg/nf-winreg-regnotifychangekeyvalue
+"""
+RegNotifyChangeKeyValue.argtypes = (
+	HKEY,  # hKey
+	BOOL,  # bWatchSubtree
+	DWORD,  # dwNotifyFilter
+	HANDLE,  # hEvent
+	BOOL,  # fAsynchronous
+)
+RegNotifyChangeKeyValue.restype = LONG
 
 RegOpenKeyEx = WINFUNCTYPE(None)(("RegOpenKeyExW", dll))
 """

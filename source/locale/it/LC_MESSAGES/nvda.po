@@ -20601,7 +20601,7 @@ msgstr "Conto parole"
 #: gui\settingsDialogs.py:2885
 msgctxt "math"
 msgid "Use native math speech in Word and Outlook"
-msgstr ""
+msgstr "Utilizza la sintesi vocale matematica nativa in Word e Outlook"
 
 #. Translators: Description for a Screen Curtain setting that shows a warning when loading
 #. the screen curtain.
@@ -20613,3 +20613,26 @@ msgstr "&Mostra sempre un avviso durante il caricamento della tendina dello sche
 #: visionEnhancementProviders\screenCurtain.py:287
 msgid "Could not enable screen curtain when performing content recognition"
 msgstr "Impossibile attivare la funzione “Screen Curtain” durante il riconoscimento dei contenuti"
+
+#: appModules/powerpnt.py:2042
+msgid "Find next / Read notes in presentation mode"
+msgstr "Trova il successivo / Leggi le note in modalità presentazione"
+
+#: gui/startupDialogs.py:179
+msgid "Launcher"
+msgstr "Lanciatore"
+
+#. Translators: Input help message for Toggle Keyboard Layout command.
+#: humanwareCommands.py:580
+msgid "Toggle Keyboard Layout shortcut"
+msgstr "Scorciatoia per attivare/disattivare il layout della tastiera"
+
+#. Translators: Input help message for generate control + up arrow command.
+#: humanwareCommands.py:699
+msgid "Generates control+up arrow"
+msgstr "Genera Control+freccia su"
+
+#. Translators: Input help message for generate control + down arrow command.
+#: humanwareCommands.py:707
+msgid "Generates control+down arrow"
+msgstr "Genera Control+freccia giù"

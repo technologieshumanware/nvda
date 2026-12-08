@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-09 08:28+0000\n"
-"PO-Revision-Date: 2026-04-12 23:26\n"
+"POT-Creation-Date: 2026-11-09 11:14-0500\n"
+"PO-Revision-Date: 2026-11-19 18:19-0500\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -16,6 +16,40 @@ msgstr ""
 "X-Crowdin-Language: fr\n"
 "X-Crowdin-File: nvda.pot\n"
 "X-Crowdin-File-ID: 2\n"
+"X-Generator: Poedit 1.8.9\n"
+
+#: appModules/powerpnt.py:2042
+msgid "Find next / Read notes in presentation mode"
+msgstr "Rechercher suivant / Lire les notes en mode présentation"
+
+#. Translators: Unicode braille indicator at the start of Math object.
+#: braille.py:344
+msgid "⠫⠍⠎ "
+msgstr "⠫⠍⠎ "
+
+#. Translators: Unicode braille indicator at the end of Math object.
+#: braille.py:346
+msgid " ⠫⠍⠑ "
+msgstr " ⠫⠍⠑ "
+
+#: gui/startupDialogs.py:179
+msgid "Launcher"
+msgstr "Lanceur"
+
+#. Translators: Input help message for Toggle Keyboard Layout command.
+#: humanwareCommands.py:580
+msgid "Toggle Keyboard Layout shortcut"
+msgstr "Raccourci permettant de basculer la disposition du clavier"
+
+#. Translators: Input help message for generate control + up arrow command.
+#: humanwareCommands.py:699
+msgid "Generates control+up arrow"
+msgstr "Génère Ctrl+flèche haut"
+
+#. Translators: Input help message for generate control + down arrow command.
+#: humanwareCommands.py:707
+msgid "Generates control+down arrow"
+msgstr "Génère Ctrl+flèche bas"
 
 #. Translators: shown when an addon API version string is unknown
 #. Translators: The word for an unknown control type.

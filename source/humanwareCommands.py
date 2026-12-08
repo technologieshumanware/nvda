@@ -63,6 +63,7 @@ SPACE_REQUIRED_GESTURES = {
 	"br(hidBrailleStandard):space+dot1+dot2+dot3+dot7",  # Space+Backspace+L -> Toggle single letter navigation
 	"br(hidBrailleStandard):space+dot1+dot3+dot4+dot5+dot7", # Space+Backspace+N -> Open a new window
 	"br(hidBrailleStandard):space+dot1+dot2+dot3+dot4+dot5+dot7",  # Space+Backspace+Q -> Opens Quick settings
+	"br(hidBrailleStandard):space+dot1+dot2+dot3+dot6+dot7",  # Space+Backspace+V -> Paste
 	# Add other gestures here that must have space pressed
 }
 
@@ -580,6 +581,8 @@ class HumanwareCommands(ScriptableObject):
 		humanware.emulateGesture("windows+i")
 
 	@script(
+		# Translators: Input help message for Toggle Keyboard Layout command.
+		description=_("Toggle Keyboard Layout shortcut"),
 		gesture=("br(hidBrailleStandard):space+dot2+dot4+dot7+dot8"),	# Backspace+Enter+I
 	)
 	def script_toggleKeyboardLayoutShortcut(self, gesture):
@@ -698,7 +701,7 @@ class HumanwareCommands(ScriptableObject):
 
 	@script(
 		# Translators: Input help message for generate control + up arrow command.
-		description=_("Generates control+upArrow"),
+		description=_("Generates control+up arrow"),
 		gesture=("br(hidBrailleStandard):space+dot2+dot3"),	# Space+D23
 	)
 	def script_generateControlUpArrow(self, gesture):
@@ -706,7 +709,7 @@ class HumanwareCommands(ScriptableObject):
 
 	@script(
 		# Translators: Input help message for generate control + down arrow command.
-		description=_("Generates control+downArrow"),
+		description=_("Generates control+down arrow"),
 		gesture=("br(hidBrailleStandard):space+dot5+dot6"),	# Space+D56
 	)
 	def script_generateControlDownArrow(self, gesture):

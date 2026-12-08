@@ -1,3 +1,6 @@
+# This file was modified for the BrailleNote evolve
+# Technologies Humanware 2026
+
 # A part of NonVisual Desktop Access (NVDA)
 # Copyright (C) 2007-2026 NV access Limited, Joseph Lee, Łukasz Golonka, Cyrille Bougot
 # This file is covered by the GNU General Public License.
@@ -16,6 +19,7 @@ import weakref
 import locale
 import gettext
 import enum
+import winreg
 import globalVars
 from logHandler import log
 import winBindings.kernel32
@@ -305,10 +309,39 @@ def isLanguageForced() -> bool:
 	return globalVars.appArgs.language is not None
 
 
+PENDING_UI_LANGUAGES_KEY = r"Control Panel\Desktop"
+"""HKCU key where Windows stores the display language picked by the user until it is applied."""
+_PENDING_UI_LANGUAGES_VALUE = "PreferredUILanguagesPending"
+
+
+def _getPendingWindowsLanguage() -> str | None:
+	"""
+	BNW-3833: fetches the display language picked by the user that Windows has not applied yet.
+	Windows applies a new display language at the next sign-in only,
+	so until then ``GetUserDefaultUILanguage`` keeps returning the previous one.
+	This is the case on the language page of OOBE.
+	:return: The normalized locale name of the pending language, ``None`` if there is none.
+	"""
+	try:
+		with winreg.OpenKey(winreg.HKEY_CURRENT_USER, PENDING_UI_LANGUAGES_KEY) as key:
+			value, _valueType = winreg.QueryValueEx(key, _PENDING_UI_LANGUAGES_VALUE)
+	except OSError:
+		return None
+	# A REG_MULTI_SZ list of languages, the first one being the display language.
+	languages = value if isinstance(value, list) else [value]
+	if not languages or not isinstance(languages[0], str) or not languages[0]:
+		return None
+	return normalizeLanguage(languages[0])
+
+
 def getWindowsLanguage():
 	"""
 	Fetches the locale name of the user's configured language in Windows.
+	BNW-3833: a display language picked by the user but not applied yet by Windows takes precedence.
 	"""
+	pendingLanguage = _getPendingWindowsLanguage()
+	if pendingLanguage:
+		return pendingLanguage
 	windowsLCID = winBindings.kernel32.GetUserDefaultUILanguage()
 	localeName = windowsLCIDToLocaleName(windowsLCID)
 	if localeName:

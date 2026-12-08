@@ -1,3 +1,6 @@
+# This file was modified for the BrailleNote evolve
+# Technologies Humanware 2026
+
 # A part of NonVisual Desktop Access (NVDA)
 # This file is covered by the GNU General Public License.
 # See the file COPYING for more details.
@@ -6,6 +9,7 @@
 """Unit tests for the languageHandler module."""
 
 import unittest
+from unittest import mock
 import winBindings.kernel32
 import languageHandler
 from languageHandler import LCID_NONE, LCIDS_TO_TRANSLATED_LOCALES
@@ -395,3 +399,36 @@ class test_getAvailableLanguages(unittest.TestCase):
 		userDefaultLangCode, userDefaultLangDesc = languageHandler.getAvailableLanguages()[0]
 		self.assertEqual(userDefaultLangCode, "Windows")
 		self.assertNotIn(userDefaultLangCode, userDefaultLangDesc)
+
+
+class Test_getWindowsLanguage_pending(unittest.TestCase):
+	"""BNW-3833: a display language picked in Windows but not applied yet takes precedence."""
+
+	def _getWindowsLanguage(self, pendingValue: object) -> str:
+		if isinstance(pendingValue, Exception):
+			queryValue = mock.Mock(side_effect=pendingValue)
+		else:
+			queryValue = mock.Mock(return_value=(pendingValue, 7))
+		with (
+			mock.patch.object(languageHandler.winreg, "OpenKey", mock.MagicMock()),
+			mock.patch.object(languageHandler.winreg, "QueryValueEx", queryValue),
+		):
+			return languageHandler.getWindowsLanguage()
+
+	def _getAppliedWindowsLanguage(self) -> str:
+		return self._getWindowsLanguage(FileNotFoundError())
+
+	def test_pendingMultiString(self):
+		self.assertEqual(self._getWindowsLanguage(["fr-CA", "en-US"]), "fr_CA")
+
+	def test_pendingString(self):
+		self.assertEqual(self._getWindowsLanguage("de-DE"), "de_DE")
+
+	def test_noPendingLanguage(self):
+		localeName = languageHandler.windowsLCIDToLocaleName(winBindings.kernel32.GetUserDefaultUILanguage())
+		self.assertEqual(self._getAppliedWindowsLanguage(), languageHandler.normalizeLanguage(localeName))
+
+	def test_emptyPendingLanguage(self):
+		for value in ([], [""], ""):
+			with self.subTest(value=value):
+				self.assertEqual(self._getWindowsLanguage(value), self._getAppliedWindowsLanguage())

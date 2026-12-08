@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-09 08:28+0000\n"
-"PO-Revision-Date: 2026-04-13 00:28\n"
+"POT-Creation-Date: 2026-11-09 11:14-0500\n"
+"PO-Revision-Date: 2026-11-20 12:23+0300\n"
 "Last-Translator: \n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
@@ -18,6 +18,818 @@ msgstr ""
 "X-Crowdin-Language: ru\n"
 "X-Crowdin-File: nvda.pot\n"
 "X-Crowdin-File-ID: 2\n"
+"X-Generator: Poedit 3.10\n"
+
+#: appModules/browserBase.py:17
+msgid "Makes the menu bar appear"
+msgstr "Отображает панель меню"
+
+#: appModules/browserBase.py:25
+msgid "Back"
+msgstr "Назад"
+
+#: appModules/browserBase.py:32 appModules/outlook.py:573
+msgid "Forward"
+msgstr "Вперёд"
+
+#: appModules/browserBase.py:39
+msgid "Toggle single letter navigation"
+msgstr "Переключение навигации по одной букве"
+
+#: appModules/browserBase.py:46
+msgid "Open a new window"
+msgstr "Открытие нового окна"
+
+#: appModules/browserBase.py:54
+msgid "Perform a text search on the current page"
+msgstr "Выполняет поиск текста на текущей странице"
+
+#: appModules/browserBase.py:61
+msgid "Find next text search result"
+msgstr "Находит следующий результат поиска"
+
+#: appModules/browserBase.py:68
+msgid "Find previous text search result"
+msgstr "Находит предыдущий результат поиска"
+
+#: appModules/browserBase.py:76
+msgid "Select address bar"
+msgstr "Выбор адресной строки"
+
+#: appModules/browserBase.py:84
+msgid "Manage bookmarks"
+msgstr "Управление закладками"
+
+#: appModules/browserBase.py:92
+msgid "Add bookmark"
+msgstr "Добавить закладку"
+
+#: appModules/browserBase.py:100
+msgid "Open browser history"
+msgstr "Открыть историю браузера"
+
+#. Translators: Input Help message for the new file command.
+#: appModules/excel.py:152 appModules/keybrf.py:161 appModules/powerpnt.py:1955
+#: appModules/winword.py:446
+msgid "New file"
+msgstr "Создать файл"
+
+#. Translators: Input Help message for the open file command.
+#: appModules/excel.py:159 appModules/keybrf.py:168 appModules/powerpnt.py:1962
+#: appModules/winword.py:438
+msgid "Open file"
+msgstr "Открыть файл"
+
+#. Translators: Input Help message for the close file command.
+#: appModules/excel.py:167 appModules/keybrf.py:175 appModules/powerpnt.py:1969
+msgid "Close file"
+msgstr "Закрыть файл"
+
+#. Translators: Input Help message for the info command.
+#: appModules/excel.py:175 appModules/powerpnt.py:2006
+msgid "Info"
+msgstr "Сведения"
+
+#. Translators: Input Help message for the open menu list command.
+#: appModules/excel.py:187 appModules/outlook.py:701
+#: appModules/powerpnt.py:2018 appModules/winword.py:643
+msgid "Open menu list"
+msgstr "Открыть список меню"
+
+#. Translators: Input Help message for the "Find Previous" command.
+#. Translators: Input Help message for the find previous command.
+#: appModules/excel.py:210 appModules/keybrf.py:216
+#: appModules/victorreader.py:87 appModules/winword.py:500
+msgid "Find previous"
+msgstr "Найти ранее"
+
+#. Translators: Input Help message for the "Find Next" command.
+#. Translators: Input Help message for the find next command.
+#: appModules/excel.py:217 appModules/keybrf.py:204
+#: appModules/victorreader.py:74 appModules/winword.py:508
+msgid "Find next"
+msgstr "Найти далее"
+
+#. Translators: Input Help message for the replace command.
+#: appModules/excel.py:229 appModules/keybrf.py:223 appModules/powerpnt.py:2065
+#: appModules/winword.py:516
+msgid "Replace"
+msgstr "Заменить"
+
+#. Translators: Input Help message for the insert hyperlink command.
+#: appModules/excel.py:236 appModules/outlook.py:690
+#: appModules/powerpnt.py:2072 appModules/winword.py:627
+msgid "Insert hyperlink"
+msgstr "Вставить гиперссылку"
+
+#. Translators: Input Help message for the edit current cell command.
+#: appModules/excel.py:244
+msgid "Edit current cell"
+msgstr "Редактировать текущую ячейку"
+
+#. Translators: Input Help message for the go to command.
+#: appModules/excel.py:252
+msgid "Go To"
+msgstr "Перейти к"
+
+#. Translators: Input Help message for the bold command.
+#: appModules/excel.py:259 appModules/outlook.py:637
+#: appModules/powerpnt.py:2116 appModules/powerpnt.py:2201
+#: appModules/winword.py:560
+msgid "Bold"
+msgstr "Полужирный"
+
+#. Translators: Input Help message for the italics command.
+#: appModules/excel.py:267 appModules/outlook.py:646
+#: appModules/powerpnt.py:2125 appModules/powerpnt.py:2209
+#: appModules/winword.py:569
+msgid "Italics"
+msgstr "Курсив"
+
+#. Translators: Input Help message for the underline command.
+#: appModules/excel.py:275 appModules/outlook.py:655
+#: appModules/powerpnt.py:2134 appModules/powerpnt.py:2217
+#: appModules/winword.py:578
+msgid "Underline"
+msgstr "Подчёркнутый"
+
+#. Translators: Input Help message for the open font dialog command.
+#: appModules/excel.py:283 appModules/outlook.py:682
+#: appModules/powerpnt.py:2143 appModules/winword.py:587
+msgid "Open font dialog"
+msgstr "Открыть диалог Шрифт"
+
+#. Translators: Input Help message for the previous sheet command.
+#: appModules/excel.py:291
+msgid "Previous sheet"
+msgstr "Предыдущий лист"
+
+#. Translators: Input Help message for the next sheet command.
+#: appModules/excel.py:300
+msgid "Next sheet"
+msgstr "Следующий лист"
+
+#. Translators: Input Help message for the select/unselect element command.
+#: appModules/explorer.py:213 appModules/keyfiles.py:60
+msgid "select/unselect element"
+msgstr "Выбрать или отменить выбор элемента"
+
+#. Translators: Input Help message for the read mode/edit mode command.
+#: appModules/keybrf.py:183
+msgid "Read Mode/Edit Mode"
+msgstr "Режим Чтения/Режим Редактирования"
+
+#. Translators: Input Help message for the "Where am I" command.
+#: appModules/keybrf.py:190 appModules/keyfiles.py:44 appModules/winword.py:483
+msgid "Where am I"
+msgstr "Где я"
+
+#. Translators: Input Help message for the replace and find next command.
+#: appModules/keybrf.py:231
+msgid "Replace and find next"
+msgstr "Заменить и найти далее"
+
+#. Translators: Input Help message for the replace and find previous command.
+#: appModules/keybrf.py:239
+msgid "Replace and find previous"
+msgstr "Заменить и найти ранее"
+
+#. Translators: Input Help message for the bookmark menu command.
+#: appModules/keybrf.py:247
+msgid "Bookmark Menu"
+msgstr "Меню закладок"
+
+#. Translators: Input Help message for the "Insert Bookmark" command.
+#: appModules/keybrf.py:254 appModules/victorreader.py:258
+msgid "Insert bookmark"
+msgstr "Вставить закладку"
+
+#: appModules/keybrf.py:261
+msgid "Jump to Bookmark"
+msgstr "Перейти к закладке"
+
+#. Translators: Input Help message for the new folder command.
+#. Translators: Input Help message for creating a new folder in the Save As dialog.
+#: appModules/keyfiles.py:13 appModules/winword.py:686
+msgid "New folder"
+msgstr "Создать папку"
+
+#. Translators: Input Help message for the search command.
+#: appModules/keyfiles.py:21 appModules/keysofthome.py:22
+msgid "Search"
+msgstr "Искать"
+
+#. Translators: Input Help message for the sort command.
+#: appModules/keyfiles.py:29
+msgid "Sort"
+msgstr "Сортировать"
+
+#. Translators: Input Help message for the rename command.
+#: appModules/keyfiles.py:37
+msgid "Rename"
+msgstr "Переименовать"
+
+#. Translators: Input Help message for the more options command.
+#: appModules/keyfiles.py:53
+msgid "More Options"
+msgstr "Дополнительные Параметры"
+
+#. Translators: Input Help message for the new expression command.
+#: appModules/keymath.py:10
+msgid "New Expression"
+msgstr "Новое Выражение"
+
+#. Translators: Input Help message for the modify expression command.
+#: appModules/keymath.py:23
+msgid "Modify Expression"
+msgstr "Изменить Выражение"
+
+#. Translators: Input Help message for the delete all expression command.
+#: appModules/keymath.py:31
+msgid "Delete all expressions"
+msgstr "Удалить все выражения"
+
+#. Translators: Input Help message for the insert braille symbol command.
+#: appModules/keymath.py:39
+msgid "Insert Braille Symbol"
+msgstr "Вставить Символ Шрифта Брайля"
+
+#. Translators: Input Help message for the insert from a BRL file command.
+#: appModules/keymath.py:48
+msgid "Insert from BRL file"
+msgstr "Вставить из файла BRL"
+
+#. Translators: Input Help message for the export to BRL file command.
+#: appModules/keymath.py:56
+msgid "Export to BRL file"
+msgstr "Экспортировать в файл BRL"
+
+#. Translators: Input Help message for the announce expression command.
+#: appModules/keymath.py:64 appModules/winword.py:281
+msgid "Announce expression"
+msgstr "Озвучить выражение"
+
+#. Translators: Input Help message for the display expression error command.
+#: appModules/keymath.py:72
+msgid "Display expression error"
+msgstr "Ошибка при показе выражения"
+
+#. Translators: Input Help message for the enable or disable expression command.
+#: appModules/keymath.py:80
+msgid "Enable or disable expression"
+msgstr "Включить или выключить выражение"
+
+#. Translators: Input help message for Refresh command.
+#: appModules/keymath.py:87 humanwareCommands.py:436
+msgid "Refresh"
+msgstr "Обновить"
+
+#. Translators: Input Help message for the export content command.
+#: appModules/keymath.py:95
+msgid "Export content"
+msgstr "Экспорт данных"
+
+#. Translators: Input Help message for the export embossing command.
+#: appModules/keymath.py:103
+msgid "Export embossing"
+msgstr "Экспорт для печати по Брайлю"
+
+#. Translators: Input Help message for the graph viewer command.
+#: appModules/keymath.py:111
+msgid "Graph viewer"
+msgstr "Просмотр диаграмм"
+
+#. Translators: Input Help message for the graph settings command.
+#: appModules/keymath.py:119
+msgid "Graph settings"
+msgstr "Настройки просмотра диаграмм"
+
+#: appModules/keysofthome.py:15
+msgid "Pin/Unpin Item To Favorites"
+msgstr "Закрепить или открепить элемент в Избранном"
+
+#. Translators: Input help message for the cut command.
+#. Translators: Input help message for Cut command.
+#: appModules/outlook.py:447 appModules/outlook.py:454
+#: appModules/powerpnt.py:1986 appModules/powerpnt.py:1992
+#: humanwareCommands.py:208
+msgid "Cut"
+msgstr "Вырезать"
+
+#. Translators: Input help message for the paste command.
+#. Translators: Input help message for Paste command.
+#: appModules/outlook.py:459 appModules/outlook.py:466
+#: appModules/powerpnt.py:1996 appModules/powerpnt.py:2002
+#: humanwareCommands.py:224
+msgid "Paste"
+msgstr "Вставить"
+
+#. Translators: Input help message for the jump to search bar command.
+#: appModules/outlook.py:471
+msgid "Jump to search bar"
+msgstr "Перейти в строку поиска"
+
+#. Translators: Input Help message for the justify alignment command.
+#: appModules/outlook.py:481 appModules/winword.py:551
+msgid "Justify alignment"
+msgstr "Выравнивание по ширине"
+
+#. Translators: Input help message for the go to folder command.
+#: appModules/outlook.py:491
+msgid "Go to folder"
+msgstr "Переход к папке"
+
+#. Translators: Input help message for the new command.
+#: appModules/outlook.py:499
+msgid "New"
+msgstr "Создать"
+
+#. Translators: Input help message for the reply command.
+#: appModules/outlook.py:507
+msgid "Reply"
+msgstr "Ответить"
+
+#. Translators: Input help message for the reply all command.
+#: appModules/outlook.py:515
+msgid "Reply all"
+msgstr "Ответить всем"
+
+#. Translators: Input help message for the send message command.
+#: appModules/outlook.py:523
+msgid "Send message"
+msgstr "Отправить сообщение"
+
+#. Translators: Input help message for the mark/unmark message command.
+#: appModules/outlook.py:536
+msgid "Mark/Unmark message"
+msgstr "Отметить или снять отметку с сообщения"
+
+#. Translators: Input Help message for the right alignment command.
+#: appModules/outlook.py:562 appModules/powerpnt.py:2106
+#: appModules/powerpnt.py:2193 appModules/winword.py:542
+msgid "Right alignment"
+msgstr "Выравнивание по правому краю"
+
+#. Translators: Input help message for the new meeting command.
+#: appModules/outlook.py:584
+msgid "New meeting"
+msgstr "Создать собрание"
+
+#. Translators: Input help message for the open command.
+#: appModules/outlook.py:592
+msgid "Open"
+msgstr "Открыть"
+
+#. Translators: Input help message for the open address book command.
+#: appModules/outlook.py:609
+msgid "Open address book"
+msgstr "Открыть адресную книгу"
+
+#. Translators: Input Help message for the center alignment command.
+#: appModules/outlook.py:628 appModules/powerpnt.py:2087
+#: appModules/powerpnt.py:2177 appModules/winword.py:524
+msgid "Center alignment"
+msgstr "Выравнивание по центру"
+
+#. Translators: Input Help message for the increase font size command.
+#: appModules/outlook.py:664 appModules/powerpnt.py:2150
+#: appModules/powerpnt.py:2225 appModules/winword.py:595
+msgid "Increase font size"
+msgstr "Увеличить размер шрифта"
+
+#. Translators: Input Help message for the decrease font size command in Microsoft Word.
+#: appModules/outlook.py:673 appModules/powerpnt.py:2158
+#: appModules/powerpnt.py:2234 appModules/winword.py:611
+msgid "Decrease font size"
+msgstr "Уменьшить размер шрифта"
+
+#. Translators: Column header in the Outlook inbox message list for the sender's name
+#: appModules/outlook.py:973
+msgid "From"
+msgstr "От"
+
+#. Translators: Column header in the Outlook inbox message list for the email subject
+#: appModules/outlook.py:975
+msgid "Subject"
+msgstr "Тема"
+
+#. Translators: Column header in the Outlook inbox message list for the received date/time
+#: appModules/outlook.py:977
+msgid "Received"
+msgstr "Получено"
+
+#: appModules/powerpnt.py:2042
+msgid "Find next / Read notes in presentation mode"
+msgstr "Найти далее/Читать заметки в режиме презентации"
+
+#. Translators: Input help message for the new slide command.
+#: appModules/powerpnt.py:2080
+msgid "New slide"
+msgstr "Создать слайд"
+
+#. Translators: Input Help message for the left alignment command.
+#: appModules/powerpnt.py:2096 appModules/powerpnt.py:2185
+#: appModules/winword.py:533
+msgid "Left alignment"
+msgstr "Выравнивание по левому краю"
+
+#. Translators: Input help message for the left align command.
+#: appModules/powerpnt.py:2101 appModules/powerpnt.py:2190
+msgid "left aligned"
+msgstr "Выровнено по левому краю"
+
+#. Translators: Input help message for the right align command.
+#: appModules/powerpnt.py:2111 appModules/powerpnt.py:2198
+msgid "right aligned"
+msgstr "Выровнено по правому краю"
+
+#. Translators: Input help message for the slide show from beginning command.
+#: appModules/powerpnt.py:2167
+msgid "Slide show from beginning"
+msgstr "Показ слайдов с начала"
+
+#. Translators: Input Help message for the "Where Am I" command.
+#: appModules/victorreader.py:33
+msgid "Where Am I"
+msgstr "Где Я"
+
+#. Translators: Input Help message for the "Book Info" command.
+#: appModules/victorreader.py:41
+msgid "Book info"
+msgstr "Сведения о книге"
+
+#. Translators: Input Help message for the "Table of Contents" command.
+#: appModules/victorreader.py:49
+msgid "Table of Contents"
+msgstr "Содержание"
+
+#. Translators: Input Help message for the "Go To Page" command.
+#: appModules/victorreader.py:57
+msgid "Go to Page"
+msgstr "Переход к странице"
+
+#. Translators: Input Help message for the "Next Page" command.
+#: appModules/victorreader.py:96
+msgid "Next page from keyboard"
+msgstr "Следующая страница с клавиатуры"
+
+#. Translators: Input Help message for the "Previous Page" command.
+#: appModules/victorreader.py:104
+msgid "Previous page from keyboard"
+msgstr "Предыдущая страница с клавиатуры"
+
+#. Translators: Input Help message for the "Beginning of Book" command.
+#: appModules/victorreader.py:112
+msgid "Beginning of book from keyboard"
+msgstr "Начало книги с клавиатуры"
+
+#. Translators: Input Help message for the "End of Book" command.
+#: appModules/victorreader.py:120
+msgid "End of book from keyboard"
+msgstr "Конец книги с клавиатуры"
+
+#. Translators: Input Help message for the "Perform alt key" command.
+#: appModules/victorreader.py:128
+msgid "Perform alt"
+msgstr "Выполнить alt"
+
+#. Translators: Input Help message for the "Up Arrow" command.
+#: appModules/victorreader.py:137
+msgid "Up Arrow"
+msgstr "Стрелка Вверх"
+
+#. Translators: Input Help message for the "Down Arrow" command.
+#: appModules/victorreader.py:145
+msgid "Down Arrow"
+msgstr "Стрелка Вниз"
+
+#. Translators: Input Help message for the "Left Arrow" command.
+#: appModules/victorreader.py:153
+msgid "Left Arrow"
+msgstr "Стрелка Влево"
+
+#. Translators: Input Help message for the "Right Arrow" command.
+#: appModules/victorreader.py:161
+msgid "Right Arrow"
+msgstr "Стрелка Вправо"
+
+#. Translators: Input Help message for the "Next Sentence" command.
+#: appModules/victorreader.py:169 appModules/victorreader.py:177
+msgid "Next Sentence"
+msgstr "Следующее Предложение"
+
+#. Translators: Input Help message for the "Previous Sentence" command.
+#: appModules/victorreader.py:185 appModules/victorreader.py:193
+msgid "Previous Sentence"
+msgstr "Предыдущее Предложение"
+
+#. Translators: Input Help message for the "Next Word" command.
+#. Translators: Input help message for Next Word command.
+#: appModules/victorreader.py:201 appModules/victorreader.py:209
+#: humanwareCommands.py:492
+msgid "Next Word"
+msgstr "Следующее Слово"
+
+#. Translators: Input Help message for the "Previous Word" command.
+#. Translators: Input help message for Previous Word command.
+#: appModules/victorreader.py:217 appModules/victorreader.py:225
+#: humanwareCommands.py:500
+msgid "Previous Word"
+msgstr "Предыдущее Слово"
+
+#. Translators: Input Help message for the "Increase Speed" command.
+#: appModules/victorreader.py:233
+msgid "Increase Speed"
+msgstr "Увеличить Скорость"
+
+#. Translators: Input Help message for the "Decrease Speed" command.
+#: appModules/victorreader.py:241
+msgid "Decrease Speed"
+msgstr "Уменьшить Скорость"
+
+#. Translators: Input Help message for the "Toggle Text and Audio Book" command.
+#: appModules/victorreader.py:249
+msgid "Toggle between text and audio book"
+msgstr "Переключение между текстовой и аудио книгой"
+
+#. Translators: Input Help message for the "Jump to Bookmark" command.
+#: appModules/victorreader.py:266
+msgid "Jump to bookmark"
+msgstr "Перейти к закладке"
+
+#. Translators: Input Help message for the "Bookmark List" command.
+#: appModules/victorreader.py:274
+msgid "Bookmark list"
+msgstr "Список закладок"
+
+#. Translators: Input Help message for the "Rename Bookmark" command.
+#: appModules/victorreader.py:282
+msgid "Rename bookmark"
+msgstr "Переименовать закладку"
+
+#. Translators: Input Help message for the "Previous Heading" command.
+#: appModules/victorreader.py:398
+msgid "Previous heading"
+msgstr "Предыдущий заголовок"
+
+#. Translators: Input Help message for the "Previous Heading 1" command.
+#: appModules/victorreader.py:406
+msgid "Previous heading 1"
+msgstr "Предыдущий заголовок 1"
+
+#. Translators: Input Help message for the "Previous Heading 2" command.
+#: appModules/victorreader.py:414
+msgid "Previous heading 2"
+msgstr "Предыдущий заголовок 2"
+
+#. Translators: Input Help message for the "Previous Heading 3" command.
+#: appModules/victorreader.py:422
+msgid "Previous heading 3"
+msgstr "Предыдущий заголовок 3"
+
+#. Translators: Input Help message for the key math command.
+#: appModules/winword.py:261
+msgid "KeyMath"
+msgstr "KeyMath"
+
+#. Translators: Input Help message for the insert template command.
+#: appModules/winword.py:271
+msgid "Insert template"
+msgstr "Вставить шаблон"
+
+#. Translators: Input Help message for the copy MathML to clipboard command.
+#: appModules/winword.py:293
+msgid "Copy MathML to clipboard"
+msgstr "Скопировать MathML в буфер обмена"
+
+#. Translators: Input Help message for the insert equation to document / insert or edit equation command.
+#: appModules/winword.py:303
+msgid "Insert equation to document / Insert or edit equation"
+msgstr "Вставить уравнение в документ / Вставить или изменить уравнение"
+
+#. Translators: Input Help message for the insert braille symbol command.
+#: appModules/winword.py:314
+msgid "Insert braille symbol"
+msgstr "Вставить символ шрифта Брайля"
+
+#. Translators: Input Help message for the word count command.
+#: appModules/winword.py:466
+msgid "Word count"
+msgstr "Подсчёт слов"
+
+#. Translators: Unicode braille indicator at the start of Math object.
+#: braille.py:344
+msgid "⠫⠍⠎ "
+msgstr "⠫⠍⠎ "
+
+#. Translators: Unicode braille indicator at the end of Math object.
+#: braille.py:346
+msgid " ⠫⠍⠑ "
+msgstr " ⠫⠍⠑ "
+
+#. Translators: announcement for interaction with a braille edit box
+#: brailleInput.py:208
+msgid "A Braille entry is required"
+msgstr "Требуется ввод по Брайлю"
+
+#. Translators: announcement for turning off the native braille
+#: brailleInput.py:211
+msgid "Native Braille off"
+msgstr "Собственный шрифт Брайля выключен"
+
+#: gui/startupDialogs.py:179
+msgid "Launcher"
+msgstr "Оболочка"
+
+#. Translators: Input help message for toggle Braille grade command.
+#: humanwareCommands.py:189
+msgid "Toggle Braille grade"
+msgstr "Изменить режим Брайля"
+
+#. Translators: Input help message for Undo command.
+#: humanwareCommands.py:232
+msgid "Undo"
+msgstr "Отменить"
+
+#. Translators: Input help message for Redo command.
+#: humanwareCommands.py:240
+msgid "Redo"
+msgstr "Повторить"
+
+#. Translators: Input help message for Save command.
+#: humanwareCommands.py:248
+msgid "Save"
+msgstr "Сохранить"
+
+#. Translators: Input help message for Save As command.
+#: humanwareCommands.py:256
+msgid "Save as"
+msgstr "Сохранить как"
+
+#. Translators: Input help message for Delete command.
+#: humanwareCommands.py:264
+msgid "Delete"
+msgstr "Удалить"
+
+#. Translators: Input help message for Select All command.
+#: humanwareCommands.py:272
+msgid "Select all"
+msgstr "Выделить всё"
+
+#. Translators: Input help message for Print command.
+#: humanwareCommands.py:280
+msgid "Print"
+msgstr "Печать"
+
+#. Translators: Input help message for drive selection command.
+#: humanwareCommands.py:288
+msgid "Drive selection"
+msgstr "Выбор носителя"
+
+#. Translators: Input help message for Open context menu command.
+#: humanwareCommands.py:296 humanwareCommands.py:304
+msgid "Open context menu"
+msgstr "Открыть контекстное меню"
+
+#. Translators: Input help message for Alt key command.
+#: humanwareCommands.py:312
+msgid "Alt"
+msgstr "Alt"
+
+#. Translators: Input help message for Open Options menu command.
+#: humanwareCommands.py:358 humanwareCommands.py:366
+msgid "Open Options menu"
+msgstr "Открыть меню Параметры"
+
+#. Translators: Input help message for Spell Check command.
+#: humanwareCommands.py:374
+msgid "Spell check"
+msgstr "Проверка правописания"
+
+#. Translators: Input help message for Start Selection command.
+#: humanwareCommands.py:393
+msgid "Start selection"
+msgstr "Начать выделение"
+
+#. Translators: Input help message for End Selection command.
+#: humanwareCommands.py:402
+msgid "End selection"
+msgstr "Завершить выделение"
+
+#. Translators: Input help message for Play / Pause command.
+#: humanwareCommands.py:412
+msgid "Play / pause"
+msgstr "Воспроизведение/Пауза"
+
+#. Translators: Input help message for Next Track command.
+#: humanwareCommands.py:420
+msgid "Next track"
+msgstr "Следующий трек"
+
+#. Translators: Input help message for Previous Track command.
+#: humanwareCommands.py:428
+msgid "Previous track"
+msgstr "Предыдущий трек"
+
+#. Translators: Input help message for Home key command.
+#: humanwareCommands.py:444
+msgid "Home"
+msgstr "Home"
+
+#. Translators: Input help message for End key command.
+#: humanwareCommands.py:452
+msgid "End"
+msgstr "End"
+
+#. Translators: Input help message for Control + Home key command.
+#: humanwareCommands.py:460
+msgid "Control Home"
+msgstr "Control Home"
+
+#. Translators: Input help message for Control + End key command.
+#: humanwareCommands.py:468
+msgid "Control End"
+msgstr "Control End"
+
+#. Translators: Input help message for Page Down key command.
+#: humanwareCommands.py:476
+msgid "Page Down"
+msgstr "Page Down"
+
+#. Translators: Input help message for Page Up key command.
+#: humanwareCommands.py:484
+msgid "Page Up"
+msgstr "Page Up"
+
+#. Translators: Input help message for Cycle through screen elements command.
+#: humanwareCommands.py:516
+msgid "Cycle through screen elements"
+msgstr "Циклический переход по элментам экрана"
+
+#. Translators: Input help message for Next document command.
+#: humanwareCommands.py:524
+msgid "Next document"
+msgstr "Следующий документ"
+
+#. Translators: Input help message for Previous document command.
+#: humanwareCommands.py:532
+msgid "Previous document"
+msgstr "Предыдущий документ"
+
+#. Translators: Input help message for Close document command.
+#: humanwareCommands.py:540
+msgid "Close document"
+msgstr "Закрыть документ"
+
+#. Translators: Input help message for Apps switcher command.
+#: humanwareCommands.py:548 humanwareCommands.py:556
+msgid "App switcher shortcut"
+msgstr "Панель Задач Ярлык"
+
+#. Translators: Input help message for Notifications Center command.
+#: humanwareCommands.py:564
+msgid "Notification Center shortcut"
+msgstr "Центр Уведомлений Ярлык"
+
+#. Translators: Input help message for Windows Settings command.
+#: humanwareCommands.py:572
+msgid "Windows Settings shortcut"
+msgstr "Параметры Windows ярлык"
+
+#. Translators: Input help message for Toggle Keyboard Layout command.
+#: humanwareCommands.py:580
+msgid "Toggle Keyboard Layout shortcut"
+msgstr "Переключение Раскладки Клавиатуры ярлык"
+
+#. Translators: Input help message for Quick Settings shortcut command.
+#: humanwareCommands.py:588
+msgid "Quick Settings shortcut"
+msgstr "Быстрые Настройки ярлык"
+
+#. Translators: Input Help message for the browse mode elements list command.
+#: humanwareCommands.py:596
+msgid "Elements list"
+msgstr "Список элементов"
+
+#. Translators: Input help message for Open Main Menu command.
+#: humanwareCommands.py:645
+msgid "Open Main Menu"
+msgstr "Открыть Главное Меню"
+
+#. Translators: Input help message for Select Language Profile command.
+#: humanwareCommands.py:688
+msgid "Select Language Profile"
+msgstr "Выбрать Языковой Профиль"
+
+#. Translators: Input help message for generate control + up arrow command.
+#: humanwareCommands.py:699
+msgid "Generates control+up arrow"
+msgstr "Создаёт control+upArrow"
+
+#. Translators: Input help message for generate control + down arrow command.
+#: humanwareCommands.py:707
+msgid "Generates control+down arrow"
+msgstr "Создаёт control+downArrow"
 
 #. Translators: shown when an addon API version string is unknown
 #. Translators: The word for an unknown control type.
